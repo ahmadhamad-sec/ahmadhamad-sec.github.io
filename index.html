@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Ahmad Hamad (SH!VA) | Network and Information Security</title>
+<meta name="description" content="Portfolio of Ahmad Hamad (SH!VA), a Network and Information Security student at An-Najah National University and founder of the ZeroTrace cybersecurity team.">
+<meta name="author" content="Ahmad Hamad">
+<meta name="theme-color" content="#060807">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://ahmadhamad-sec.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Ahmad Hamad (SH!VA)">
+<meta property="og:description" content="Network and Information Security student. Founder of ZeroTrace.">
+<meta property="og:url" content="https://ahmadhamad-sec.github.io/">
+<meta property="og:image" content="https://ahmadhamad-sec.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ahmad Hamad, SH!VA, Network and Information Security">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/ChakraPetch-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="net" aria-hidden="true"></canvas>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="SH!VA, back to top">SH<b>!</b>VA</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#team">ZeroTrace</a>
+      <a href="#terminal">Terminal</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero wrap" id="top">
+    <div>
+      <h1>Ahmad Hamad</h1>
+      <p class="nick">SH<b>!</b>VA</p>
+      <p class="lead">I build networks, break them on purpose, and measure what happens. Fourth-year Network and Information Security student and founder of ZeroTrace.</p>
+      <p class="actions"><a class="btn solid" href="#projects">See projects</a> <a class="btn" href="https://github.com/ahmadhamad-sec">GitHub profile</a></p>
+    </div>
+
+    <figure class="lab" data-state="up">
+      <svg viewBox="0 0 480 262" role="img" aria-label="Lab topology. PC1 connects to R2, R2 to R3, and R3 to PC2. R1 connects to both R2 and R3 as a backup path.">
+        <g class="wire"><path d="M100 146 240 36 380 146"/><path d="M100 146H380"/></g>
+        <g class="live"><path d="M30 236 100 146M380 146 450 236"/></g>
+        <g class="s-up"><path class="on" d="M100 146H380"/><path class="pk" pathLength="100" d="M30 236 100 146H380L450 236"/><path class="pk d" pathLength="100" d="M30 236 100 146H380L450 236"/></g>
+        <g class="s-cut"><path class="off" d="M100 146H380"/><circle cx="240" cy="146" r="17"/><path class="x" d="m232 138 16 16m0-16-16 16"/></g>
+        <g class="s-alt"><path class="on" d="M100 146 240 36 380 146"/><path class="pk" pathLength="100" d="M30 236 100 146 240 36 380 146 450 236"/><path class="pk d" pathLength="100" d="M30 236 100 146 240 36 380 146 450 236"/></g>
+        <g class="node"><circle cx="240" cy="36" r="27"/><circle cx="100" cy="146" r="27"/><circle cx="380" cy="146" r="27"/><rect x="2" y="217" width="58" height="38" rx="5"/><rect x="420" y="217" width="58" height="38" rx="5"/></g>
+        <g class="name"><text x="240" y="42">R1</text><text x="100" y="152">R2</text><text x="380" y="152">R3</text><text x="31" y="242">PC1</text><text x="449" y="242">PC2</text></g>
+      </svg>
+      <p class="route"><span>r2# show ip route 172.16.1.0/24</span><output id="route" aria-live="polite">via 10.1.0.10, eth2  cost 20</output></p>
+      <div class="ctl">
+        <button type="button" data-act="link">Unplug the link</button>
+        <button type="button" data-act="silent">Fail it silently</button>
+        <button type="button" data-act="restore" disabled>Restore</button>
+      </div>
+      <figcaption>A replay of my SH!VA lab, using its median measured outages. Not a live network.</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap split" id="about">
+    <h2>About</h2>
+    <div class="prose">
+      <p>I study Network and Information Security at An-Najah National University in Palestine. Most of my work sits where networking meets automation: Linux labs that I can rebuild from one file, scripts that test them, and data that shows whether an idea holds up.</p>
+      <p>On the security side I am exploring network defence, digital forensics, malware analysis and web application security, and I practise with my team for Capture the Flag competitions.</p>
+      <dl class="facts">
+        <div><dt>University</dt><dd>An-Najah National University</dd></div>
+        <div><dt>Major</dt><dd>Network and Information Security</dd></div>
+        <div><dt>Level</dt><dd>Fourth-year student</dd></div>
+        <div><dt>Location</dt><dd>Palestine</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="wrap" id="projects">
+    <h2>Projects</h2>
+    <article class="project">
+      <div>
+        <h3>SH<b>!</b>VA</h3>
+        <p class="sub">Reproducible network automation and resilience testing</p>
+        <p>One topology file builds a redundant OSPF network. Scripts then break the same link in two ways and time how long traffic is lost. If the interface goes down, the router knows at once. If packets vanish while the interface stays up, OSPF has to wait for its Dead timer.</p>
+        <p><strong>My part:</strong> automation scripts, failure experiments, web dashboard, Windows launcher, dataset and paper. It builds on netlab, containerlab and FRRouting, which belong to their own authors.</p>
+        <p class="tech">Python, Bash, FastAPI, React, C#, Docker, netlab, containerlab, FRRouting</p>
+        <p class="links"><a href="https://github.com/ahmadhamad-sec/networks-design-and-emulations/tree/ahmad-noman-hamad/Ahmad%20Noman%20Hamad">Source and documentation</a></p>
+      </div>
+      <div class="data">
+        <h4>Median traffic outage</h4>
+        <dl class="bars">
+          <div><dt>Physical failure, 12 runs</dt><dd><i class="meter ok"></i>20 ms</dd></div>
+          <div><dt>Silent failure, 5 runs</dt><dd><i class="meter bad"></i>3502.8 ms</dd></div>
+        </dl>
+        <p>Bars are to scale. OSPF Hello 1 s, Dead 4 s, small lab on one virtual machine.</p>
+      </div>
+    </article>
+    <article class="project">
+      <div>
+        <h3>SilentLink</h3>
+        <p class="sub">Error protection for pulse interval wireless communication</p>
+        <p>Pulse interval schemes store data in the silence between pulses, so one missed pulse can shift everything after it. SilentLink closes each 4-byte block with a check silence and a marker silence. The receiver can then repair one pulse fault, or flag the block instead of guessing.</p>
+        <p><strong>My part:</strong> protection scheme, simulation study and paper.</p>
+        <p class="tech">DPIM, weighted checksum, Monte Carlo simulation, LaTeX</p>
+        <p class="links"><a href="https://github.com/AuthorGate/wireless-networks-and-security-">Course repository</a></p>
+      </div>
+      <div class="data">
+        <h4>Messages delivered at 16 dB</h4>
+        <dl class="bars">
+          <div><dt>SilentLink</dt><dd><i class="meter ok w91"></i>91.3%</dd></div>
+          <div><dt>On-off keying</dt><dd><i class="meter w80"></i>79.9%</dd></div>
+          <div><dt>Plain DPIM</dt><dd><i class="meter w62"></i>61.6%</dd></div>
+        </dl>
+        <p>Simulation only. The cost is a raw data rate 38% lower than DPIM and 73% lower than on-off keying.</p>
+      </div>
+    </article>
+    <p class="note">Both are course projects, submitted to repositories owned by <a href="https://github.com/AuthorGate">AuthorGate</a>. Other papers in those repositories belong to their own authors.</p>
+  </section>
+
+  <section class="wrap" id="skills">
+    <h2>Skills</h2>
+    <p class="key"><span class="chip">Used in my projects</span> <span class="chip learn">Studying and practising</span></p>
+    <div class="skills">
+      <div><h3>Programming and scripting</h3><ul><li>Python</li><li>Bash</li><li>TypeScript</li><li>JavaScript</li><li>C#</li><li class="learn">PHP</li></ul></div>
+      <div><h3>Networking</h3><ul><li>OSPF</li><li>FRRouting</li><li>netlab</li><li>containerlab</li><li class="learn">Packet Tracer</li></ul></div>
+      <div><h3>Cybersecurity</h3><ul><li>Packet capture</li><li>tcpdump</li><li class="learn">Wireshark</li></ul></div>
+      <div><h3>Operating systems</h3><ul><li>Linux</li><li>Ubuntu</li><li>Windows</li><li class="learn">Kali Linux</li></ul></div>
+      <div><h3>Web development</h3><ul><li>HTML5</li><li>CSS3</li><li>React</li><li>FastAPI</li></ul></div>
+      <div><h3>Tools and virtualization</h3><ul><li>Git</li><li>GitHub</li><li>Docker</li><li>VMware</li><li>LaTeX</li><li class="learn">VirtualBox</li></ul></div>
+    </div>
+  </section>
+
+  <section class="wrap split" id="team">
+    <h2>ZeroTrace</h2>
+    <div class="prose">
+      <p class="big">A cybersecurity team of four, which I founded.</p>
+      <p>We learn security by doing it together: sharing what we study, working through technical problems as a group, and practising for Capture the Flag competitions.</p>
+    </div>
+  </section>
+
+  <section class="wrap" id="terminal">
+    <h2>Terminal</h2>
+    <div class="term">
+      <div class="out" id="out" role="log" aria-label="Terminal output" tabindex="0"></div>
+      <form id="cli" autocomplete="off">
+        <label for="cmd">visitor@shiva:~$</label>
+        <input id="cmd" type="text" maxlength="80" spellcheck="false" autocapitalize="none" aria-label="Terminal command">
+      </form>
+    </div>
+    <p class="quick" aria-label="Example commands"><button type="button">help</button> <button type="button">about</button> <button type="button">projects</button> <button type="button">fail silent</button> <button type="button">restore</button></p>
+    <noscript><p>The terminal needs JavaScript. Everything it shows is also on this page.</p></noscript>
+  </section>
+
+  <section class="wrap split" id="contact">
+    <h2>Contact</h2>
+    <div class="prose">
+      <p class="big">The best place to reach me is GitHub.</p>
+      <p class="actions"><a class="btn solid" href="https://github.com/ahmadhamad-sec">github.com/ahmadhamad-sec</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap"><span class="brand">SH<b>!</b>VA</span><span>Ahmad Hamad</span><a href="#top">Back to top</a></footer>
+</body>
+</html>
